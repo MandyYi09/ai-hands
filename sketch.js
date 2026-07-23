@@ -41,8 +41,11 @@ function draw() {
     
     let distance = dist(thumbTip.x, thumbTip.y, indexTip.x, indexTip.y)
     let mappedDistance = map(distance, 20,350, 0, 255)
-    console.log(distance)
+    // console.log(distance)
     background(mappedDistance,0,0)
+
+    fill(0,0,255)
+
     circle(thumbTip.x,thumbTip.y,30)
     circle(indexTip.x,indexTip.y, 20)
     
